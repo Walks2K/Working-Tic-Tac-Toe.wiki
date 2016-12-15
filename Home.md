@@ -1,1 +1,1 @@
-Welcome to the the Wiki for my simple Noughts and Crosses program.
+Welcome to the the Wiki for my simple Noughts and Crosses program. It originally started as a fun little project originally aimed to be "Tic-Tac-Toe", but I have been given an assignment to make a Noughts and Crosses program (Player vs Player only but since I had it completed, I decided to add additional features).
