@@ -1,3 +1,5 @@
 Competitive AI: The competitive AI is designed to never let you win by blocking your every move whilst creating good ones of their own. I have not been able to beat it when I give the AI the first turn. However, taking the first turn myself usually allows me to have a double cross victory almost all the time. Very basic in terms of strategy but very powerful and hard to defeat.
 
 Fun AI: The FunAI is based on the Competitive AI's programming but has been stripped of every feature such as trying to set themselves up for a win with calculated moves and instead just picks spots at random unless he sees you trying to make a winning play. This means that if you go for a basic three you have a very low chance of winning but attempting double crosses will usually gain results.
+
+Unbeatable AI: Still in development and can be beaten easily if you have the first turn. Hoping to improve it at some point.
